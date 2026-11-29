@@ -5,17 +5,17 @@ HTTP (HyperText Transfer Protocol) is a communication protocol used to transfer 
 ## How HTTP Works
 HTTP follows a **request-response model**:
 
-1. **Client sends a request:** A browser or application requests data or a resource from a server.
-2. **Server processes the request:** The server receives the request, performs the required operations, and retrieves or processes the data.
-3. **Server sends a response:** The server returns the requested information along with a status code.
-4. **Client displays the result:** The client uses the received response to display information to the user.
+1. Client sends a request: A browser or application requests data or a resource from a server.
+2. Server processes the request: The server receives the request, performs the required operations, and retrieves or processes the data.
+3. Server sends a response: The server returns the requested information along with a status code.
+4. Client displays the result: The client uses the received response to display information to the user.
 
 ## HTTP Methods
-- **GET:** Retrieves data from the server.
-- **POST:** Sends data to the server, often to create a new resource.
-- **PUT:** Updates or replaces an existing resource.
-- **PATCH:** Partially updates an existing resource.
-- **DELETE:** Removes a resource.
+- GET: Retrieves data from the server.
+- POST: Sends data to the server, often to create a new resource.
+- PUT: Updates or replaces an existing resource.
+- PATCH: Partially updates an existing resource.
+- DELETE: Removes a resource.
 
 ## HTTP Status Codes
 Status codes indicate the result of a request.
